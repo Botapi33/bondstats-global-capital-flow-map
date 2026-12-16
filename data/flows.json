@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T07:41:17.545Z",
+  "generatedAt": "2026-12-16T19:07:35.778Z",
   "status": "live",
   "title": "BondStats Global Capital Flow Map",
   "indicator": {
@@ -22,7 +22,7 @@
       "code": "GB",
       "name": "United Kingdom",
       "year": 2025,
-      "value": -48485091047.3305
+      "value": -113291161248.996
     },
     {
       "code": "DE",
@@ -35,12 +35,6 @@
       "name": "Switzerland",
       "year": 2025,
       "value": 22300353278.6541
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "year": 2025,
-      "value": -105453676092.156
     },
     {
       "code": "CN",
@@ -64,7 +58,7 @@
       "code": "AU",
       "name": "Australia",
       "year": 2025,
-      "value": -20113268919.7058
+      "value": -19268646704.3309
     },
     {
       "code": "CA",
