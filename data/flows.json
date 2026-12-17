@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:24:24.029Z",
+  "generatedAt": "2026-12-17T10:57:11.340Z",
   "status": "live",
   "title": "BondStats Global Capital Flow Map",
   "indicator": {
@@ -35,6 +35,12 @@
       "name": "Switzerland",
       "year": 2025,
       "value": 22300353278.6541
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "year": 2025,
+      "value": -105453676092.156
     },
     {
       "code": "CN",
